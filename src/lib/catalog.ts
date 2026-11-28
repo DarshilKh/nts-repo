@@ -892,11 +892,15 @@ export const products: Product[] = [
     image: {
       src: `${IMG}/toll-boom-barrier.jpg`,
       remote: `${WP}/2025/05/toll-boom-barrier.jpg`,
-      alt: "Toll boom barrier, normal and extra lane",
+      alt: "Boom Barrier",
       width: 1024,
       height: 1024,
     },
     heading: "Boom Barrier ( Normal & Extra Lane)",
+    intro: [
+      "A Boom Barrier is the gate that controls every vehicle entering or leaving a toll lane. Network Toll Solution's Boom Barrier has a 3 metre boom driven by a 24V / 48V BLDC stepper motor and driver, and it opens in just 0.6 seconds, so traffic keeps moving. It is assured for 5 million operations, which makes it a dependable choice for busy toll plazas.",
+      "The Boom Barrier is built for easy integration. It has Wiegand input ports, inductive loop detector inputs and a manual opening switch, red and green light outputs and a TCP/IP connection, so it works with RFID readers, loop detectors and your lane controller. The boom can be set to open left to right or right to left, the structure is 3 mm MS powder coated, and the barrier comes in blue, orange, yellow or black. It suits toll lanes as well as residential apartments, corporate offices and parking zones.",
+    ],
     models: [
       {
         name: "Boom Barrier ( Normal & Extra Lane)",
@@ -921,7 +925,7 @@ export const products: Product[] = [
         image: {
           src: `${IMG}/toll-boom-barrier.jpg`,
           remote: `${WP}/2025/05/toll-boom-barrier.jpg`,
-          alt: "Toll boom barrier, normal and extra lane",
+          alt: "Boom Barrier",
           width: 1024,
           height: 1024,
         },
@@ -1461,7 +1465,7 @@ export const products: Product[] = [
     image: {
       src: `${IMG}/ms-weigh-in-motion.jpg`,
       remote: `${WP}/2025/05/hybrid-weigh-in-motion-1.jpg`,
-      alt: "Hybrid weigh in motion bending plate installed in a toll lane",
+      alt: "Electronic Road Weighbridge",
       width: 1024,
       height: 1024,
     },
@@ -1489,6 +1493,10 @@ export const products: Product[] = [
       },
     ],
     heading: "MS Weigh in Motion",
+    intro: [
+      "Bending-plate weigh-in-motion systems that capture axle and gross weight at up to 60 km/h without stopping traffic.",
+      "Our Electronic Road Weighbridge, also known as toll plaza weigh in motion, weighs every vehicle while it keeps moving, so trucks do not have to stop at a static scale. It records axle and gross weight and passes the reading to the toll management system, which helps you enforce axle load limits and apply the right toll class. Choose between hybrid and bending plate systems, both built to handle high traffic volumes.",
+    ],
     models: [
       {
         name: "Hybrid Weigh in Motion",
@@ -1498,7 +1506,7 @@ export const products: Product[] = [
         image: {
           src: `${IMG}/ms-weigh-in-motion.jpg`,
           remote: `${WP}/2025/05/hybrid-weigh-in-motion-1.jpg`,
-          alt: "Hybrid weigh in motion bending plate installed in a toll lane",
+          alt: "Electronic Road Weighbridge",
           width: 1024,
           height: 1024,
         },
@@ -1618,9 +1626,9 @@ export const products: Product[] = [
       },
     ],
     seo: {
-      title: "Toll Plaza Weigh-in-Motion | Toll Plaza MS Wim - NT Solutions",
+      title: "Electronic Road Weighbridge | Toll Plaza Weigh in Motion",
       description:
-        "Network Toll Solutions offers Toll Plaza Weigh-in-Motion, Toll Plaza MS Wim in Delhi, India at reasonable price. For Any inquiry call us or mail now.",
+        "Network Toll Solution offers Electronic Road Weighbridge, Toll Plaza Weigh in Motion which is designed for efficient vehicle weighing and integrated toll management.",
     },
     source: "https://networktoll.com/ms-weigh-in-motion/",
   },
@@ -2385,7 +2393,7 @@ export const products: Product[] = [
     image: {
       src: `${IMG}/rfid-tag.png`,
       remote: `${WP}/2025/08/3-931x1024.png`,
-      alt: "RFID anti metal tag, model NTS-RT 15",
+      alt: "RFID Tags Supplier",
       width: 1000,
       height: 856,
     },
@@ -2406,7 +2414,7 @@ export const products: Product[] = [
         image: {
           src: `${IMG}/rfid-tag.png`,
           remote: `${WP}/2025/08/3-931x1024.png`,
-          alt: "RFID anti metal tag, model NTS-RT 15",
+          alt: "RFID Metal Tags Supplier",
           width: 1000,
           height: 856,
         },
@@ -2450,7 +2458,7 @@ export const products: Product[] = [
         image: {
           src: `${IMG}/rfid-tag-alien-9640.png`,
           remote: `${WP}/2025/08/1-931x1024.png`,
-          alt: "Alien 9640 RFID label inlay",
+          alt: "RFID Labels Supplier",
           width: 1000,
           height: 866,
         },
@@ -2811,9 +2819,9 @@ export const products: Product[] = [
       },
     ],
     seo: {
-      title: "RFID Tags RFID Labels Jewellery Tags Supplier India",
+      title: "RFID Tags Supplier | RFID Labels Supplier - NT Solution",
       description:
-        "Network Toll Solution is one of the best supplier for RFID Tags/Labels, RFID Jewellery Tags also RFID Metal Tags for Clothes at reasonable price. Enquire us or call today.",
+        "Network Toll Solution is one of the best RFID Tags and Labels Supplier which offers RFID Metal Tags, Jewellery Tags and many more.",
     },
     source: "https://networktoll.com/rfid-tags-supplier/",
   },
@@ -2960,7 +2968,7 @@ export const products: Product[] = [
     image: {
       src: `${IMG}/solar-panel-tag.jpg`,
       remote: `${WP}/2025/05/Solar-Panel-Tag.jpg`,
-      alt: "RFID solar panel tag, model NWS-RT 01",
+      alt: "RFID Solar Panel Tags",
       width: 1024,
       height: 1024,
     },
@@ -2985,7 +2993,7 @@ export const products: Product[] = [
         image: {
           src: `${IMG}/solar-panel-tag.jpg`,
           remote: `${WP}/2025/05/Solar-Panel-Tag.jpg`,
-          alt: "RFID solar panel tag, model NWS-RT 01",
+          alt: "RFID Solar Panel Tags",
           width: 1024,
           height: 1024,
         },

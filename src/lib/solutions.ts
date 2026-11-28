@@ -68,6 +68,15 @@ export const solutions: Solution[] = [
     intro: [
       "Network Toll Solutions offers a comprehensive and secure Toll Management Software (TMS) to streamline toll collection, maximise revenue and ensure transparency. Our software caters to the specific needs of toll road projects in India, adhering to NHAI guidelines and integrating seamlessly with existing infrastructure.",
     ],
+    gallery: [
+      {
+        src: "/images/real/solution-toll.webp",
+        remote: "",
+        alt: "automated toll collection system",
+        width: 1600,
+        height: 805,
+      },
+    ],
     sections: [
       {
         title: "Ensuring Smooth and Secure Transactions",
@@ -124,6 +133,12 @@ export const solutions: Solution[] = [
           "Network Toll Solutions' TMS is the ideal choice for toll road authorities seeking a comprehensive, secure and efficient solution. Contact us today to learn more about how our innovative software can streamline your toll collection operations and maximise revenue.",
         ],
       },
+      {
+        title: "Built for an Automated Toll Collection System",
+        body: [
+          "Together, these features make Network Toll's TMS the software core of an automated toll collection system. FASTag RFID identification, ANPR backup, automatic vehicle classification and weigh-in-motion all report to one plaza server, so each lane charges the right toll without manual steps, and your team sees every transaction in one place.",
+        ],
+      },
     ],
     video: "https://www.youtube.com/embed/4axSzYVqzz0",
     brochures: [
@@ -136,7 +151,7 @@ export const solutions: Solution[] = [
     seo: {
       title: "Toll Management Software | Toll Plaza Software - NT Solutions",
       description:
-        "Network Toll Solutions offers best toll management software and Toll Management System in Delhi, India at reasonable price.",
+        "Network Toll Solutions offers best toll management software, automated toll collection system and toll plaza software in Delhi, India.",
     },
     source: "https://networktoll.com/toll-management-software/",
   },
@@ -232,7 +247,8 @@ export const solutions: Solution[] = [
     name: "Smart Parking Management",
     desc: "FASTag-based entry and exit, real-time bay counting and guidance displays, with boom barriers, CCTV and ANPR controlling access across the facility.",
     detail: true,
-    heading: "Network Toll Solution: Simplify Parking with Automated Technology",
+    heading: "Automated Car Parking Systems",
+    tagline: "Simplify parking with automated technology",
     intro: [
       "Network Toll Solution offers a comprehensive suite of parking management systems designed to streamline your parking operation and enhance the user experience. Our solutions leverage the latest automation and data management advancements to eliminate frustration and create a smooth, efficient parking experience.",
     ],
@@ -299,7 +315,7 @@ export const solutions: Solution[] = [
       {
         src: `${IMG}/smart-parking-entry-exit.jpg`,
         remote: `${WP}/2025/05/parking-2.jpg`,
-        alt: "Seamless FASTag entry and exit at a parking facility",
+        alt: "Automated Car Parking Systems, Smart Parking Management",
         width: 1024,
         height: 683,
       },
