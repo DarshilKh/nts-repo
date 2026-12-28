@@ -93,6 +93,14 @@ export const viewport: Viewport = {
  */
 const GA_MEASUREMENT_ID = "G-P78XZ1LV1V";
 
+/**
+ * Second GA4 property (G-MX51XTGYMX), added at the SEO team's request. Both
+ * properties are configured from the one gtag.js loader below, so every page
+ * reports to the old property and this one. Remove an ID here to stop
+ * reporting to it.
+ */
+const GA_EXTRA_MEASUREMENT_IDS = ["G-MX51XTGYMX"];
+
 export default function RootLayout({
   children,
 }: Readonly<{
@@ -116,7 +124,8 @@ export default function RootLayout({
               {`window.dataLayer = window.dataLayer || [];
 function gtag(){dataLayer.push(arguments);}
 gtag('js', new Date());
-gtag('config', '${GA_MEASUREMENT_ID}');`}
+gtag('config', '${GA_MEASUREMENT_ID}');
+${GA_EXTRA_MEASUREMENT_IDS.map((id) => `gtag('config', '${id}');`).join("\n")}`}
             </Script>
           </>
         )}
